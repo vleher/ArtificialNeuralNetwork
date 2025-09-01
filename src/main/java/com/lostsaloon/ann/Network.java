@@ -5,25 +5,25 @@ import java.util.Map;
 import java.util.Optional;
 
 public interface Network {
-  void addInputData(List<Double> inputData);
+	void addInputData(List<Double> inputData);
 
-  public Map<String, Edge> getAllEdges();
+	public Map<String, Edge> getAllEdges();
 
-  public Map<String, Node> getAllNodes();
+	public Map<String, Node> getAllNodes();
 
-  Edge getEdge(String key);
+	Edge getEdge(String key);
 
-  public List<Edge> getEdgesWithInput(Node node);
+	public List<Edge> getEdgesWithInput(Node node);
 
-  List<Edge> getEdgesWithInputLevel(int level);
+	List<Edge> getEdgesWithInputLevel(int level);
 
-  public List<Edge> getEdgesWithOutput(Node node);
+	public List<Edge> getEdgesWithOutput(Node node);
 
-  String getId();
+	String getId();
 
-    public List<Node> getNodesAtLevel(Integer level);
+	public List<Node> getNodesAtLevel(Integer level);
 
-  Optional<Node> getOutputNode();
+	Optional<Node> getOutputNode();
 
-  int getTotalLevels();
+	int getTotalLevels();
 }
